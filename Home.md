@@ -32,6 +32,9 @@ link game -> [จารย์ครับ ผมมาแล้ว(key).zip](htt
 ชี้นิ้วขึ้น/ลง/ซ้าย/ขวา เพื่อควบคุมตัวละคร
 
 
+link game -> [จารย์ครับ ผมมาแล้ว(hand).zip](https://github.com/minyjae/project-cpe-g15/files/12736048/hand.zip)
+
+
 
 ## ทีมพัฒนา
 > ![23766](https://github.com/minyjae/project-cpe-g15/assets/139341501/e7578762-b76d-416a-8efd-b070c856cc28)
