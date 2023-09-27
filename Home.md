@@ -24,7 +24,7 @@
 กดปุ่ม (W,A,S,D) หรือ กดลูกศรเพื่อเคลื่อนที่ไปมา
 
 
-link game -> [จารย์ครับ ผมมาแล้ว(key).zip](https://github.com/minyjae/project-cpe-g15/files/12735982/key.zip)
+link game -> [จารย์ครับ ผมมาแล้ว(key).zip](https://github.com/minyjae/project-cpe-g15/files/12735982/key.zip) หรือ https://scratch.mit.edu/projects/899331511
 
 ### เวอร์ชั่นควบคุมด้วยมือ
 > ![26233](https://github.com/minyjae/project-cpe-g15/assets/139341501/fbfabe0b-b7e3-4e36-80b5-f40b04766759)
