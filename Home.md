@@ -23,6 +23,9 @@
 
 กดปุ่ม (W,A,S,D) หรือ กดลูกศรเพื่อเคลื่อนที่ไปมา
 
+
+link game -> [จารย์ครับ ผมมาแล้ว(key).zip](https://github.com/minyjae/project-cpe-g15/files/12735982/key.zip)
+
 ### เวอร์ชั่นควบคุมด้วยมือ
 > ![26233](https://github.com/minyjae/project-cpe-g15/assets/139341501/fbfabe0b-b7e3-4e36-80b5-f40b04766759)
 
@@ -30,7 +33,7 @@
 
 
 
-**## ทีมพัฒนา**
+## ทีมพัฒนา
 > ![23766](https://github.com/minyjae/project-cpe-g15/assets/139341501/e7578762-b76d-416a-8efd-b070c856cc28)
 
 นายณัฏฐชัย บุบผา (660610752)
